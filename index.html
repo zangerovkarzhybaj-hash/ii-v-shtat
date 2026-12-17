@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИИ в штат · ЖИ штатта</title>
+<meta name="description" content="Нанимаем ИИ на должности в малом бизнесе: готовые запросы для Claude. Бесплатно.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#13214a;--navy2:#1c2d63;--yellow:#f5c518;--text:#f4f6fb;--muted:#aab4d4;--card:#1a2a5c;--line:#2c3f7d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:var(--text);font-family:Montserrat,system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 24px}
+.tag{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:900;padding:4px 10px;border-radius:6px;font-size:13px;letter-spacing:.04em}
+h1{font-size:clamp(34px,8vw,56px);font-weight:900;margin:14px 0 6px;line-height:1.05}
+h1 span{color:var(--yellow)}
+.lead{font-size:18px;color:var(--muted);margin:0 0 6px}
+.kz{color:var(--muted);font-size:15px;font-style:italic}
+.staff{display:flex;align-items:center;gap:10px;margin:22px 0 0;font-weight:700}
+.staff b{background:var(--yellow);color:var(--navy);border-radius:999px;padding:2px 12px}
+h2{font-size:24px;margin:40px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.role{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-weight:700}
+.role small{display:block;color:var(--muted);font-weight:500;margin-top:4px}
+.role.on{border-color:var(--yellow);box-shadow:0 0 0 1px var(--yellow) inset}
+.role.on::after{content:"НАНЯТ";display:inline-block;margin-top:8px;font-size:11px;background:var(--yellow);color:var(--navy);padding:2px 8px;border-radius:4px;font-weight:900}
+.step{background:var(--navy2);border-radius:14px;padding:18px;margin:12px 0;border-left:4px solid var(--yellow)}
+.step h3{margin:0 0 6px;font-size:18px}
+.step p{margin:0 0 10px;color:var(--muted)}
+.prompt{background:#0d1736;border-radius:10px;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:14px;white-space:pre-wrap;word-break:break-word;color:#e8ecf8}
+button.copy{margin-top:8px;background:var(--yellow);color:var(--navy);border:0;border-radius:8px;padding:8px 14px;font:700 14px Montserrat,sans-serif;cursor:pointer}
+.note{background:#2a1f0a;border:1px solid #6b5313;color:#f7e3a3;border-radius:10px;padding:12px 14px;font-size:14px}
+footer{color:var(--muted);font-size:13px;padding:36px 0 48px;border-top:1px solid var(--line);margin-top:40px}
+a{color:var(--yellow)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="tag">Қаржыбай · Қаржы мен Заң</span>
+  <h1>ИИ <span>в штат</span></h1>
+  <p class="lead">Нанимаем ИИ на должности в вашем бизнесе. Рутину делает он, решаете вы. Готовые запросы для Claude, бесплатно, за 2 минуты.</p>
+  <p class="kz">ЖИ штатта: бизнесіңізге ЖИ-ді қызметке аламыз. Күнделікті жұмысты ол істейді, шешімді сіз қабылдайсыз.</p>
+  <div class="staff">Штат сейчас: <b id="count">1</b></div>
+</header>
+
+<h2>Должности</h2>
+<div class="grid">
+  <div class="role on">Бухгалтер-учётчик<small>реальная прибыль из выписки</small></div>
+  <div class="role">Кассир-сверщик<small>скоро</small></div>
+  <div class="role">Маркетолог<small>скоро</small></div>
+  <div class="role">Кадровик<small>скоро</small></div>
+  <div class="role">Закупщик<small>скоро</small></div>
+  <div class="role">Секретарь<small>скоро</small></div>
+  <div class="role">Аналитик<small>скоро</small></div>
+  <div class="role">Проверка договоров<small>скоро</small></div>
+</div>
+
+<h2>Нанимаем ИИ-бухгалтера</h2>
+<p class="lead">Что нужно: Claude (claude.ai), выписка из банка за месяц или квартал в Excel или PDF.</p>
+
+<div class="step"><h3>1. Даём должностную инструкцию</h3>
+<p>Создайте проект в Claude и вставьте это в «Инструкции проекта». Подставьте свои данные.</p>
+<div class="prompt">Ты мой ИИ-бухгалтер. Бизнес — [тип], [ИП/ТОО], [налоговый режим], Казахстан, город [город]. Считай по Налоговому кодексу РК 2026 года. Если не уверен — скажи, что проверить у бухгалтера.</div>
+<button class="copy">Скопировать</button></div>
+
+<div class="step"><h3>2. Разносит выписку</h3>
+<p>Загрузите выписку и отправьте:</p>
+<div class="prompt">Разложи все операции из выписки по статьям: выручка, закуп, аренда, зарплата, налоги, прочее. Отметь операции, похожие на личные траты.</div>
+<button class="copy">Скопировать</button></div>
+
+<div class="step"><h3>3. Показывает реальную прибыль</h3>
+<div class="prompt">Посчитай реальную прибыль за [период] и сколько я могу безопасно забирать себе каждый месяц.</div>
+<button class="copy">Скопировать</button></div>
+
+<div class="step"><h3>4. Ищет дыры</h3>
+<div class="prompt">Проверь мой бизнес по чеклисту: наценка по товарам, зависимость от поставщиков, кассовый разрыв, договоры, сроки отчётности. Что исправить первым?</div>
+<button class="copy">Скопировать</button></div>
+
+<p class="note">Перед загрузкой уберите из файлов номера карт и ИИН. Отчётность сдаёте и подписываете вы сами; цифры перед сдачей сверяйте с бухгалтером.</p>
+
+<p>Полный разбор на примере кофейни — <a href="https://youtu.be/ANkFlyC0cZg">видео на YouTube</a>.</p>
+
+<footer>
+Общая информация, не консультация. Создано с помощью ИИ · ЖИ жасаған.<br>
+Новые должности — каждую неделю в <a href="https://www.tiktok.com/@karzhybai_zangero">TikTok</a> и <a href="https://www.youtube.com/channel/UC-NZtrQRpOfi1dAYJGHh23w">YouTube</a>.
+</footer>
+</div>
+<script>
+document.querySelectorAll('button.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.previousElementSibling.textContent;
+    var done=function(){b.textContent='Скопировано ✓';setTimeout(function(){b.textContent='Скопировать'},1500)};
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,done)}else{done()}
+  });
+});
+document.getElementById('count').textContent=document.querySelectorAll('.role.on').length;
+</script>
+</body>
+</html>
